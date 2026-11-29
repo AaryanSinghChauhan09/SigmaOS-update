@@ -14,3 +14,7 @@ cargo test
 ```
 
 Part of the SigmaOS multi-repository component ecosystem.
+
+## See Also
+
+- [SigmaOS-pkg-solver](../SigmaOS-pkg-solver/README.md) — package solver- [SigmaOS-downgrade](../SigmaOS-downgrade/README.md) — package downgrade
