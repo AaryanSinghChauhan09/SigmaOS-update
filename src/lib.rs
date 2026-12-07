@@ -1,5 +1,4 @@
 #![forbid(unsafe_code)]
-
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-update — SigmaOS-style system updater.
 //!
