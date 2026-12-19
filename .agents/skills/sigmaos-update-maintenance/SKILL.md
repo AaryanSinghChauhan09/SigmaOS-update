@@ -1,6 +1,6 @@
 ---
 name: sigmaos-update-maintenance
-description: Maintain SigmaOS-update (system): Update notifier & apply (apt backend)
+description: "Maintain SigmaOS-update (system): Update notifier & apply (apt backend)"
 ---
 
 # SigmaOS-update Maintenance & Parity Skill
