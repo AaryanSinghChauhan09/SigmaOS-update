@@ -17,7 +17,7 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS-pkg-solver](../SigmaOS-pkg-solver/README.md) — package solver- [SigmaOS-downgrade](../SigmaOS-downgrade/README.md) — package downgrade
+- [SigmaOS-pkg-solver](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver) — package solver- [SigmaOS-downgrade](https://github.com/AaryanSinghChauhan09/SigmaOS-downgrade) — package downgrade
 
 ## Commands
 
