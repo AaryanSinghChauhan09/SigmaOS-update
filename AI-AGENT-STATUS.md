@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-update
 - **Description:** Update notifier & apply (apt backend)
-- **Implementation:** Rust crate — 2 source file(s), ~566 LOC
+- **Implementation:** Rust — 3 source file(s), ~576 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs(readme): rewrite with real model + full CLI (2026-12-20)
