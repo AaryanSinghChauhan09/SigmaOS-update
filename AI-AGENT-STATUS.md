@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~566 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add Debian-edition readiness gates to STATUS (2026-12-20)
+- **Last commit:** docs(readme): rewrite with real model + full CLI (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
