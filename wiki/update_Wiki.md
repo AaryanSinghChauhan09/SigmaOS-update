@@ -4,7 +4,7 @@ Update notifier & apply (apt backend)
 
 ## Component contract
 
-- **Provides:** update-agent, staged-rollout, rollback-daemon
+- **Provides:** `update-agent`, `staged-rollout`, `rollback-daemon`
 - **Depends on:** SigmaOS-common, SigmaOS-packages, SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
