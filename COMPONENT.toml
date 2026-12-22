@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Update notifier & apply (apt backend)"
-upstream = ["https://github.com/flatcar/update-engine"]
+upstream = ["https://github.com/flatcar/update_engine"]
 
 [contract]
 provides = ["update-agent", "staged-rollout", "rollback-daemon"]
