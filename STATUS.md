@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `update-agent`, `staged-rollout`, `rollback-daemon`
+- **Provides:** update-agent, staged-rollout, rollback-daemon
 - **Consolidation / Suite Status:** Canonical suite `update` (`SigmaOS-update`)
 - **Consolidated Constituents (7):** `SigmaOS-backup-tool`, `SigmaOS-mintbackup`, `SigmaOS-mintupdate`, `SigmaOS-timeshift`, `SigmaOS-upgrade`, `SigmaOS-upgrade-info`, `SigmaOS-upgrade-legacy`
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
