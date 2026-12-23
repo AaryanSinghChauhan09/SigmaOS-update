@@ -44,6 +44,23 @@ cargo fmt --check
 
 Part of the SigmaOS multi-repository component ecosystem.
 
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+On the Debian track, `sigmaos-update` wraps `apt`/`unattended-upgrades`
+with `apt-listchanges` review — it never invokes `pacman` on Debian
+targets.
+
+- [ ] Signed `.deb` publish into the `trixie-sigmaos` reprepro suite via
+      `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key,
+      `SIGMAOS_DEB_SIGN_KEY` from CI secrets, never committed).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when
+      building the Debian live image.
+- [ ] Installed-system verification: `apt install sigmaos-update` on a
+      clean trixie system; `piuparts` install/upgrade and `autopkgtest`
+      smoke green in CI.
+- [ ] Resolve unresolved `depends_on` (`SigmaOS-common`, `SigmaOS-packages`)
+      and verify via `./tools-sigmaos.sh check`.
+
 ## See Also
 
 - [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) — rolling-release update manager with channels and notifications
