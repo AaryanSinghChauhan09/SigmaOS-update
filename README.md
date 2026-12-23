@@ -72,3 +72,7 @@ targets.
 - [SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) — rolling-release update manager with channels and notifications
 - [SigmaOS-pkg-solver](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver) — package solver
 - [SigmaOS-downgrade](https://github.com/AaryanSinghChauhan09/SigmaOS-downgrade) — package downgrade
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
